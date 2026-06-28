@@ -364,6 +364,24 @@ export function renderPage(
               }),
             ]}
           </Body>
+          {/* Custom: 站台 disclaimer（每頁顯示、不依賴 footer 外掛） */}
+          <footer
+            class="site-disclaimer"
+            style={{
+              maxWidth: "750px",
+              margin: "1rem auto 2.5rem",
+              padding: "1rem 2rem 0",
+              borderTop: "1px solid var(--lightgray)",
+              color: "var(--gray)",
+              fontSize: "0.78rem",
+              lineHeight: "1.7",
+              textAlign: "center",
+            }}
+          >
+            本站為個人整理的遊戲設計學習筆記，僅供參考，<strong>非專業遊戲設計建議</strong>。
+            內容資料截至 2026 年 6 月，可能隨理解進展而調整；引用之框架、論文與來源請以原作者原文為準。
+            <div style={{ marginTop: "0.6rem", opacity: 0.7 }}>© 2026 · Built with Quartz</div>
+          </footer>
         </div>
       </body>
       {pageResources.js
